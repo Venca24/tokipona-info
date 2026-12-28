@@ -59,6 +59,7 @@ compress_html:
 exclude:
   - AGENTS.md
   - CONTRIBUTING.md
+  - container/
   - Dockerfile
   - LICENSE
   - Rakefile
